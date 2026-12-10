@@ -1,8 +1,6 @@
 # sway-crosshair
 
-[English](#-english) · [Español](#-español)
 
----
 
 # English
 
