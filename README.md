@@ -110,7 +110,7 @@ Not applicable: this program targets Linux/Wayland.
 ## 2. Build and install
 
 ```sh
-git clone https://github.com/<your-user>/sway-crosshair.git
+git clone https://github.com/brech899/sway-crosshair.git
 cd sway-crosshair
 cargo build --release
 install -Dm755 target/release/sway-crosshair ~/.local/bin/sway-crosshair
@@ -355,7 +355,7 @@ No aplica: este programa es para Linux/Wayland.
 ## 2. Compilar e instalar
 
 ```sh
-git clone https://github.com/<tu-usuario>/sway-crosshair.git
+git clone https://github.com/brech899/sway-crosshair.git
 cd sway-crosshair
 cargo build --release
 install -Dm755 target/release/sway-crosshair ~/.local/bin/sway-crosshair
